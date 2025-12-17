@@ -2,6 +2,9 @@
 
 A beautiful, interactive web application that helps development teams manage project workflows, generate visual Gantt charts, and track change requests during the development lifecycle.
 
+##Live Link 
+https://ictmanagement.netlify.app/
+
 ## 🎯 Features
 
 - **Visual Project Creation**: Initialize projects as "Documentation" or "System Development"
