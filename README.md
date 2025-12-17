@@ -43,12 +43,7 @@ A beautiful, interactive web application that helps development teams manage pro
 
 ### Method 3: PowerShell/Terminal
 
-1. **Navigate to the project folder**:
-   ```powershell
-   cd "C:\Users\chege\OneDrive\Desktop\C++"
-   ```
-
-2. **Open in browser**:
+1. **Open in browser**:
    ```powershell
    # Windows PowerShell
    Start-Process index.html
